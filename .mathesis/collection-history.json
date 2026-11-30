@@ -16,6 +16,9 @@
     "versions/v2/manuscript/verify.py": "472f924e6cee101dce1b857cdd6ba4b1a96e5c14750843c27d7d9418b3c20b3f",
     "versions/v2/paper.json": "4f33fc8988d14a812b5dbd9fcc9588acb6dc0eeff42e0104e6c7919f57b3b7b7",
     "versions/v2/paper.pdf": "305c7dc094953b40a24b7d4026344b8eb59023fdc1862e14829947590ddd5080",
+    "versions/v2/publication/paper.json": "3234a83bbfdc110d72ec9248c44cdd8a321e55879aefb73fd78a25726c4f27db",
+    "versions/v2/publication/paper.pdf": "305c7dc094953b40a24b7d4026344b8eb59023fdc1862e14829947590ddd5080",
+    "versions/v2/publication/source.archive": "63943470c0a544408236a63faca97c1229a5ed602da3e2184c16b2489fcb27a9",
     "versions/v2/source.archive": "63943470c0a544408236a63faca97c1229a5ed602da3e2184c16b2489fcb27a9"
   },
   "source_commit": "e507f6786412ef1fdce12b8cad83cdb1e86330fd",
