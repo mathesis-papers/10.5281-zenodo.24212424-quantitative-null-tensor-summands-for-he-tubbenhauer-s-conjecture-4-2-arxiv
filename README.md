@@ -38,6 +38,8 @@ Original authors are listed above. Formalization contributors and attribution ar
 
 [中文阅读](https://papers.trureturing.org/he-tubbenhauer-2025-null-tensor-summand/he-tubbenhauer-2025-null-tensor-summand/zh/) · [Read in English](https://papers.trureturing.org/he-tubbenhauer-2025-null-tensor-summand/he-tubbenhauer-2025-null-tensor-summand/en/)
 
+[Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
+
 [Slides](https://papers.trureturing.org/he-tubbenhauer-2025-null-tensor-summand/he-tubbenhauer-2025-null-tensor-summand/slides/) ([sources](books/he-tubbenhauer-2025-null-tensor-summand/slides/)) · [Videos](https://papers.trureturing.org/he-tubbenhauer-2025-null-tensor-summand/he-tubbenhauer-2025-null-tensor-summand/films/) ([sources](books/he-tubbenhauer-2025-null-tensor-summand/films/))
 
 These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/he-tubbenhauer-2025-null-tensor-summand/mathesis-materials.json).
