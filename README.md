@@ -36,15 +36,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/he-tubbenhauer-2025-null-tensor-summand/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.24212424-quantitative-null-tensor-summands-for-he-tubbenhauer-s-conjecture-4-2-arxiv/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/he-tubbenhauer-2025-null-tensor-summand/he-tubbenhauer-2025-null-tensor-summand/zh/) · [Read in English](https://papers.trureturing.org/he-tubbenhauer-2025-null-tensor-summand/he-tubbenhauer-2025-null-tensor-summand/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.24212424-quantitative-null-tensor-summands-for-he-tubbenhauer-s-conjecture-4-2-arxiv/he-tubbenhauer-2025-null-tensor-summand/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.24212424-quantitative-null-tensor-summands-for-he-tubbenhauer-s-conjecture-4-2-arxiv/he-tubbenhauer-2025-null-tensor-summand/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/he-tubbenhauer-2025-null-tensor-summand/he-tubbenhauer-2025-null-tensor-summand/slides/) ([sources](books/he-tubbenhauer-2025-null-tensor-summand/slides/)) · [Videos](https://papers.trureturing.org/he-tubbenhauer-2025-null-tensor-summand/he-tubbenhauer-2025-null-tensor-summand/films/) ([sources](books/he-tubbenhauer-2025-null-tensor-summand/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.24212424-quantitative-null-tensor-summands-for-he-tubbenhauer-s-conjecture-4-2-arxiv/he-tubbenhauer-2025-null-tensor-summand/slides/) ([sources](books/he-tubbenhauer-2025-null-tensor-summand/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.24212424-quantitative-null-tensor-summands-for-he-tubbenhauer-s-conjecture-4-2-arxiv/he-tubbenhauer-2025-null-tensor-summand/films/) ([sources](books/he-tubbenhauer-2025-null-tensor-summand/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/he-tubbenhauer-2025-null-tensor-summand/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.24212424-quantitative-null-tensor-summands-for-he-tubbenhauer-s-conjecture-4-2-arxiv/mathesis-materials.json).
 
 ## Book and formalization
 
